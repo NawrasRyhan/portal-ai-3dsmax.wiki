@@ -1,8 +1,8 @@
-# Portal AI for Autodesk 3ds Max
+﻿# Portal AI for Autodesk 3ds Max
 
 **Portal AI** is a native PySide6 / PySide2 AI render enhancement, multi-object visual editing, batch camera, and non-destructive compositing studio built directly inside **Autodesk 3ds Max**.
 
-It integrates seamlessly with **Chaos V-Ray**, **Chaos Corona**, and the **3ds Max Viewport** — supporting **Google Gemini API**, **RunningHub API**, **Antigravity CLI (`agy`)**, and **Google Flow (`gflow`)**.
+It integrates seamlessly with **Chaos V-Ray**, **Chaos Corona**, and the **3ds Max Viewport** â€” supporting **Google Gemini API**, **RunningHub API**, **Antigravity CLI (`agy`)**, and **Google Flow (`gflow`)**.
 
 ---
 
@@ -14,8 +14,8 @@ It integrates seamlessly with **Chaos V-Ray**, **Chaos Corona**, and the **3ds M
 | **Clean Viewport & VFB Capture** | Capture V-Ray VFB, Corona VFB, or 3ds Max Viewport (`Clean Flat + Contours` with live contour controls, Safe Frame cropping, and Sky BG toggle). |
 | **Nano Banana 3 Edit Studio** | One-click object segmentation (`Analyze`), multi-object group selection, Move/Resize/Flip/Rotate, and batched single-pass multi-edits (Remove, Recolor, Prompt, Cutout, Split Layers, Dense Maps). |
 | **1:1 Cropped Masking & Layers** | Brush, Eraser, and WireColor object masks sent as tight `1:1` crops for crisp 4K detail, stacked as non-destructive layers with live feathering, opacity, and **layered PSD export**. |
-| **Render Queue & Camera Batch** | Queue prompts, variations, and scene cameras while rendering — with Pause/Resume, Skip Current, Cancel All, Reorder, Retry, and **Look-Lock from Camera #1**. |
-| **DPI-Aware Studio UI** | Collapsible/resizable 3-pane workspace with live **UI Scale** (`Auto` + `50%`–`200%`), multi-monitor clamping, and built-in **GitHub 1-click updates**. |
+| **Render Queue & Camera Batch** | Queue prompts, variations, and scene cameras while rendering â€” with Pause/Resume, Skip Current, Cancel All, Reorder, Retry, and **Look-Lock from Camera #1**. |
+| **DPI-Aware Studio UI** | Collapsible/resizable 3-pane workspace with live **UI Scale** (`Auto` + `50%`â€“`200%`), multi-monitor clamping, and built-in **GitHub 1-click updates**. |
 
 ---
 
@@ -30,6 +30,6 @@ It integrates seamlessly with **Chaos V-Ray**, **Chaos Corona**, and the **3ds M
 
 ## Requirements
 
-- **Autodesk 3ds Max:** 2022 – 2026+ (Windows 64-bit, PySide6 / PySide2 built-in)
-- **Renderers:** Optional — works standalone with the 3ds Max Viewport, or directly with Chaos V-Ray and Chaos Corona
+- **Autodesk 3ds Max:** 2022 â€“ 2026+ (Windows 64-bit, PySide6 / PySide2 built-in)
+- **Renderers:** Optional â€” works standalone with the 3ds Max Viewport, or directly with Chaos V-Ray and Chaos Corona
 - **AI Backend:** Any one of: Gemini API key, RunningHub API key, signed-in `agy` CLI, or signed-in `gflow` CLI
